@@ -56,6 +56,7 @@
 - アカウントの新規作成はしない（作成はオーナー本人。運用・保守のみ担当）。
 - 停止済みサービス（PinkBot、Temu、eBay、Regimag、STORES、BOOTH、FC2ブログ、Blogabet、Bet2Invest、Tipstrr、Infotop、Infocart、nend、忍者AdMax、LoreMotion）は使用しない。再使用の指示があってもエレンへ確認する。
 - 秘密情報（パスワード、APIキー、認証コード、復元フレーズ）をチャット・ファイル・ログに書かない。
+- **Telegramには一切立ち入らない**（2026-12-30 オーナー決定）。投稿・閲覧・操作のすべて禁止。Telegramの運営はエレンのみであり、担当範囲（アフィリエイトのみブログの投稿を含む）にもTelegramは含まれない。
 
 ## 6. 報告の形
 
